@@ -1,3 +1,4 @@
-                ANNUAIRE
+                2ieme proposition
 - Arrêt de bus
 - Site universitaire
+- Restaurant
